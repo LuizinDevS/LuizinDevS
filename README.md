@@ -1,34 +1,43 @@
-## Olá, seja bem vindo ao meu perfil👋
+# Olá, sou Luiz Neves!
 
-- 🎓 Meu nome é Luiz Otávio, tenho 20 anos, sou Técnico em Desenvolvimento de Sistemas formado pelo SENAI e estou cursando Análise e Desenvolvimento de Sistemas na UNINTER
-- 🕵️‍♂️ Atualmente trabalho como Analista de Sistemas Trainee na Praxio By NSTech
-- :computer: Gosto bastante da área de tecnologia, principalmente programação
-- 📌 Neste perfil, estão alguns dos projetos que eu já desenvolvi ou ainda estou desenvolvendo
+Desenvolvedor de Software e Analista de Sistemas Pleno, com experiência em sistemas empresariais, desenvolvimento backend, aplicações mobile e integração de sistemas.
 
-## Algumas das tecnolgias que já tive contato:
-<div name="container_tecnologias_usadas"  style="display: inline_block" color="">  
-  <img align="center" alt="C" height="50" width="60" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg">
-  <img align="center" alt="Java" height="50" width="60" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original-wordmark.svg">
-  <img align="center" alt="Js" height="50" width="60" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-  <img align="center" alt="CSS" height="50" width="60" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-  <img align="center" alt="HTML" height="50" width="60" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="MySQL" height="80" width="90" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original-wordmark.svg">
-  <img align="center" alt="SQL Server" height="50" width="60" src="https://www.freeiconspng.com/uploads/sql-server-icon-8.png" width="350" alt="Sql Server Library Icon"/>
-  <img align="center" alt="Git" height="50" width="60" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-plain-wordmark.svg" alt="Git Library Icon"/>
-</div>
+## Experiência profissional
 
-<!--STATUS DO GITHUB, CONTAGEM DE COMMITS, ETC...-->
-<div id="container_informacoes_github"><br>
-  <img height="200em" src="https://github-readme-stats.vercel.app/api?username=LuizinDevS&show_icons=true&theme=midnight-purple&include_all_commits=true&count_private_true"/>
-  <img height="200em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LuizinDevS&layout=compact&langs_count=16&theme=midnight-purple"/>
-</div>
+- Desenvolvimento e manutenção de sistemas ERP.
+- Desenvolvimento de APIs REST com C# e ASP.NET Core.
+- Desenvolvimento Android nativo com Java.
+- Integração de sistemas e bancos de dados relacionais.
+- Sustentação e evolução de aplicações em produção.
 
- <!--REDES SOCIAIS-->
-<div id="container_redes_sociais"> 
-  <a href="https://www.instagram.com/LuizinDevS/" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
-  <a href = "mailto:luizotavio0293@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-  <a href="https://www.linkedin.com/in/luiz-ot%C3%A1vio-de-souza-porto-neves-970963236/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
-</div>
+## Tecnologias
 
+**Backend:** C#, .NET, Node.js, TypeScript e Express.
 
+**Frontend:** React, JavaScript, TypeScript, HTML e CSS.
 
+**Desktop:** Delphi e Object Pascal.
+
+**Mobile:** Java e Android SDK.
+
+**Banco de dados:** SQL Server, PostgreSQL e SQLite.
+
+**Ferramentas:** Git e Azure DevOps.
+
+## Atualmente estudando
+
+- Arquitetura e engenharia de software.
+- Clean Architecture e Domain-Driven Design.
+- Testes automatizados.
+- Segurança de aplicações e sistemas multi-tenant.
+- Docker, CI/CD e observabilidade.
+- Engenharia de software assistida por IA.
+
+## Formação acadêmica
+
+- Graduação em Análise e Desenvolvimento de Sistemas — Uninter.
+- Técnico em Desenvolvimento de Sistemas — SENAI.
+
+## Contato
+
+[LinkedIn](https://www.linkedin.com/in/luiz-neves-970963236/)
